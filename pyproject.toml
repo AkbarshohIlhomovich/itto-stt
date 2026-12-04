@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "itto-stt"
+version = "0.1.0"
+description = "Offline speech-to-text for 23 languages with an Uzbek post-processing layer; the voice module of the ITTO AI assistant"
+readme = "README.md"
+license = { text = "GPL-3.0-or-later" }
+requires-python = ">=3.9"
+dependencies = []
+classifiers = [
+    "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+    "Natural Language :: Uzbek",
+]
+
+[project.optional-dependencies]
+ffmpeg = ["imageio-ffmpeg"]
+test = ["pytest"]
+
+[project.scripts]
+itto-stt = "itto_stt.cli:main"
+
+[project.urls]
+Source = "https://github.com/AkbarshohIlhomovich/itto-stt"
+
+[tool.setuptools]
+packages = ["itto_stt"]
